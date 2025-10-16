@@ -1,0 +1,8 @@
+{
+  "app_name": "var4",
+  "version": "1.0.0",
+  "settings": {
+    "theme": "light",
+    "notifications": true
+  }
+}
