@@ -1,8 +1,9 @@
 {
-  "app_name": "var4",
+  "app_name": "var4.0",
   "version": "1.0.0",
   "settings": {
     "theme": "light",
-    "notifications": true
+    "notifications": true,
+    "max_items": 50
   }
 }
